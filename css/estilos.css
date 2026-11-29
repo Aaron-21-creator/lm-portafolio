@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #f4f4f4; color: #1a1a1a; }
+header { background: #152A1D; color: white; padding: 20px; }
+main { padding: 20px; max-width: 700px; }
+.fecha { font-weight: bold; color: #2C7A3F; }
+footer { padding: 20px; color: #444444; }
