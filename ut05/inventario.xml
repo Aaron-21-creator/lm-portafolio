@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inventario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="inventario.xsd"
+            aula="1.04" actualizado="2026-11-30">
+  <equipo id="EQ-001" tipo="router">
+    <nombre>RT-AULA-01</nombre>
+    <marca>Cisco</marca>
+    <modelo>ISR 1941</modelo>
+    <ip>192.168.10.1</ip>
+    <mac>00:1A:2B:3C:4D:01</mac>
+    <ubicacion>Rack del aula</ubicacion>
+    <fechaCompra>2025-09-15</fechaCompra>
+  </equipo>
+  <equipo id="EQ-002" tipo="switch">
+    <nombre>SW-AULA-01</nombre>
+    <marca>Cisco</marca>
+    <modelo>Catalyst 2960</modelo>
+    <ip>192.168.10.2</ip>
+    <mac>00:1A:2B:3C:4D:02</mac>
+    <ubicacion>Rack del aula</ubicacion>
+    <fechaCompra>2025-09-15</fechaCompra>
+  </equipo>
+  <equipo id="EQ-003" tipo="punto-acceso">
+    <nombre>AP-AULA-01</nombre>
+    <marca>Ubiquiti</marca>
+    <modelo>UniFi AC Lite</modelo>
+    <ip>192.168.10.3</ip>
+    <mac>00:1A:2B:3C:4D:03</mac>
+    <ubicacion>Techo, junto a la pizarra</ubicacion>
+    <fechaCompra>2025-10-02</fechaCompra>
+  </equipo>
+  <equipo id="EQ-004" tipo="servidor">
+    <nombre>SRV-AULA-01</nombre>
+    <marca>Dell</marca>
+    <modelo>PowerEdge T140</modelo>
+    <ip>192.168.10.10</ip>
+    <mac>00:1A:2B:3C:4D:04</mac>
+    <ubicacion>Armario de servidores</ubicacion>
+    <fechaCompra>2025-11-20</fechaCompra>
+  </equipo>
+  <equipo id="EQ-005" tipo="servidor">
+    <nombre>SRV-AULA-02</nombre>
+    <marca>HP</marca>
+    <modelo>ProLiant ML30</modelo>
+    <ip>192.168.10.11</ip>
+    <mac>00:1A:2B:3C:4D:05</mac>
+    <ubicacion>Armario de servidores</ubicacion>
+    <fechaCompra>2026-01-12</fechaCompra>
+  </equipo>
+  <equipo id="EQ-006" tipo="nas">
+    <nombre>NAS-AULA-01</nombre>
+    <marca>Synology</marca>
+    <modelo>DS220+</modelo>
+    <ip>192.168.10.20</ip>
+    <mac>00:1A:2B:3C:4D:06</mac>
+    <ubicacion>Armario de servidores</ubicacion>
+    <fechaCompra>2026-02-03</fechaCompra>
+  </equipo>
+</inventario>

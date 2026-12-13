@@ -1,0 +1,72 @@
+{
+  "aula": "1.04",
+  "actualizado": "2026-11-30",
+  "equipos": [
+    {
+      "id": "EQ-001",
+      "tipo": "router",
+      "nombre": "RT-AULA-01",
+      "marca": "Cisco",
+      "modelo": "ISR 1941",
+      "ip": "192.168.10.1",
+      "mac": "00:1A:2B:3C:4D:01",
+      "ubicacion": "Rack del aula",
+      "fechaCompra": "2025-09-15"
+    },
+    {
+      "id": "EQ-002",
+      "tipo": "switch",
+      "nombre": "SW-AULA-01",
+      "marca": "Cisco",
+      "modelo": "Catalyst 2960",
+      "ip": "192.168.10.2",
+      "mac": "00:1A:2B:3C:4D:02",
+      "ubicacion": "Rack del aula",
+      "fechaCompra": "2025-09-15"
+    },
+    {
+      "id": "EQ-003",
+      "tipo": "punto-acceso",
+      "nombre": "AP-AULA-01",
+      "marca": "Ubiquiti",
+      "modelo": "UniFi AC Lite",
+      "ip": "192.168.10.3",
+      "mac": "00:1A:2B:3C:4D:03",
+      "ubicacion": "Techo, junto a la pizarra",
+      "fechaCompra": "2025-10-02"
+    },
+    {
+      "id": "EQ-004",
+      "tipo": "servidor",
+      "nombre": "SRV-AULA-01",
+      "marca": "Dell",
+      "modelo": "PowerEdge T140",
+      "ip": "192.168.10.10",
+      "mac": "00:1A:2B:3C:4D:04",
+      "ubicacion": "Armario de servidores",
+      "fechaCompra": "2025-11-20"
+    },
+    {
+      "id": "EQ-005",
+      "tipo": "servidor",
+      "nombre": "SRV-AULA-02",
+      "marca": "HP",
+      "modelo": "ProLiant ML30",
+      "ip": "192.168.10.11",
+      "mac": "00:1A:2B:3C:4D:05",
+      "ubicacion": "Armario de servidores",
+      "fechaCompra": "2026-01-12"
+    },
+    {
+      "id": "EQ-006",
+      "tipo": "nas",
+      "nombre": "NAS-AULA-01",
+      "marca": "Synology",
+      "modelo": "DS220+",
+      "ip": "192.168.10.20",
+      "mac": "00:1A:2B:3C:4D:06",
+      "ubicacion": "Armario de servidores",
+      "fechaCompra": "2026-02-03"
+    }
+  ]
+}
